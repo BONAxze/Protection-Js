@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "login": "adhamislam12",
+  "seed": "#FF8A3D",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": false,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "stats",
+    "streak",
+    "hero"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "𝓓𝓪𝓭𝓭𝔂",
+    "subtitle": "I like things that are different and diverse",
+    "typing": true,
+    "avatarShape": "soft",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Egypt"
+      },
+      {
+        "icon": "code",
+        "label": "Ai"
+      }
+    ]
+  },
+  "about": {
+    "title": "Project Information",
+    "items": [
+      {
+        "icon": "visibility_off",
+        "label": "Anti-DevTools & Anti-Console"
+      },
+      {
+        "icon": "ad_off",
+        "label": "Advanced Browser Scanning"
+      },
+      {
+        "icon": "verified",
+        "label": "Web Protection & Anti-iFrame"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Language Use",
+    "groups": [
+      {
+        "title": "Language",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript (ES6+)"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "Cursor-Trail-Windows",
+      "BiB-Caty-VScode-Theme",
+      "M3Y_Color-Xed-Editor",
+      "Protection-Js"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "",
+    "contributions": "",
+    "repos": "",
+    "followers": "",
+    "calendar": "",
+    "weekdays": "",
+    "languages": "",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [],
+    "card": true
+  }
+}
